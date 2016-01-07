@@ -34,3 +34,21 @@ PUT api/account/:id
 ##### Returned
 
     No content, just HTTP 200 OK
+
+
+### Get account by Id
+
+GET api/account/:id
+
+##### Requested
+
+No body
+
+##### Returned
+
+    {
+      "Email": "user@example.com",
+      "Name": "Smith",
+      "FirstName": "John",
+      "Pseudo": "Jojo"
+    }
