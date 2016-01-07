@@ -42,7 +42,7 @@ GET api/account/:id
 
 ##### Requested
 
-No body
+     No body
 
 ##### Returned
 
