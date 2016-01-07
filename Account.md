@@ -1,0 +1,36 @@
+# Account
+
+### Create account
+
+POST api/account
+
+##### Requested
+
+    {
+      "Pseudo" : "Utilisateur",
+      "Password": "motdepasse",
+      "Email": "user@example.com",
+      "Name": "Smith",
+      "FirstName": "John"
+    }
+
+##### Returned
+
+    No content, just HTTP 200 OK
+
+### Update account
+
+PUT api/account/:id
+
+##### Requested
+
+    {
+      "Email": "user@example.com",
+      "FirstName": "John",
+      "Name": "Smith",
+      "Password": "motdepasse",
+    }
+
+##### Returned
+
+    No content, just HTTP 200 OK
