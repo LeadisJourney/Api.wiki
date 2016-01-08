@@ -1,3 +1,3 @@
 Welcome to the Leadis Journey's Api wiki !
 
-+ Account 
++ [Account wiki](https://github.com/LeadisJourney/Api/wiki/Account)
