@@ -50,5 +50,17 @@ GET api/account/:id
       "Email": "user@example.com",
       "Name": "Smith",
       "FirstName": "John",
-      "Pseudo": "Jojo"
+      "Pseudo": "Utilisateur"
     }
+
+### Desactivate account
+
+DELETE api/account/:id
+
+##### Requested
+
+     No body
+
+##### Returned
+
+     No content, just HTTP 200 OK
