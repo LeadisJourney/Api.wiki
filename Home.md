@@ -4,4 +4,5 @@ Front-End Communication
 + [Account wiki](https://github.com/LeadisJourney/Api/wiki/Account)
 
 Back-End Communication
-+ Comming soon...
++ Communication between the Compilation/Execution part's HTTP server and the API's HTTP client.
+  --> Informations transmission
