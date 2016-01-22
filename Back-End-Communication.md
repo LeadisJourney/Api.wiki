@@ -10,7 +10,7 @@ POST ce/status
     {
       "UsedId" : "242134566467",
       "RequestId" : "134355533",
-      "Code": "int main {...}",
+      "Code": "int main() {...}",
       "Language": "C",
       "Type": "Syntaxe"
     }
