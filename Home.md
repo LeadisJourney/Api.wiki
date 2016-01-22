@@ -1,8 +1,8 @@
 Welcome to the Leadis Journey's Api wiki !
 
-Front-End Communication
+**Front-End Communication**
 + [Account wiki](https://github.com/LeadisJourney/Api/wiki/Account)
 
-Back-End Communication
-+ Communication between the Compilation/Execution part's HTTP server and the API's HTTP client.
-  --> Informations transmission
+**Back-End Communication**   
+Communication between the Compilation/Execution part's HTTP server and the API's HTTP client.
+  + [Back-End wiki](https://github.com/LeadisJourney/Api/wiki/Back-End Communication)
