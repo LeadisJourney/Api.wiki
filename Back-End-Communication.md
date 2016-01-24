@@ -24,6 +24,7 @@ Type can be "Syntaxe" or "CE".
       "Status" : "OK",
       "Errors" : ["I'm an error", "Another one"],
       "Warnings" : ["I'm a warning", "Me Too"],
+      "Result" : "..."
     }
 
 Errors and Warnings are collections, can be empty.
