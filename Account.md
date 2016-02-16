@@ -20,7 +20,7 @@ POST v0.1/api/account
 
 ### Update account
 
-PUT api/account/:id
+PUT v0.1/api/account/:id
 
 ##### Requested
 
@@ -38,7 +38,7 @@ PUT api/account/:id
 
 ### Get account by Id
 
-GET api/account/:id
+GET v0.1/api/account/:id
 
 ##### Requested
 
@@ -55,7 +55,7 @@ GET api/account/:id
 
 ### Desactivate account
 
-DELETE api/account/:id
+DELETE v0.1/api/account/:id
 
 ##### Requested
 
