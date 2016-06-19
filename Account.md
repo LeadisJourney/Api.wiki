@@ -18,6 +18,21 @@ POST v0.1/api/account
 
     No content, just HTTP 200 OK
 
+### LogIn
+
+POST v0.1/api/account/login
+
+##### Requested
+
+    {
+      "Email": "user@example.com",
+      "Password": "motdepasse"
+    }
+
+##### Returned
+
+    No content, just HTTP 200 OK
+
 ### Update account
 
 PUT v0.1/api/account/:id
