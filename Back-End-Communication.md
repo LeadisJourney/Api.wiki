@@ -12,11 +12,11 @@ POST v0.1/ce/status
       "RequestId" : "134355533",
       "Code": "int main() {...}",
       "Language": "C",
-      "Type": "Syntaxe"
+      "Type": "Compilation"
     }
 
 Language can be "C" or "C++".   
-Type can be "Syntaxe" or "CE".   
+Type can be "Compilation" or "Execution".   
 
 ##### Returned
 
