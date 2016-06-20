@@ -31,7 +31,10 @@ POST v0.1/api/account/login
 
 ##### Returned
 
-    No content, just HTTP 200 OK
+    {
+      "Token" : "eyJhbGciOiJodHRw[...]XNzIjoiaHR0cDovL2xlYWRpc2pvdXJuZXkuZnIiLCJhdWQiOiJub29icyJ9
+                 knc9LELhEmudoFCxh5XY1e1l6dQUb8fC5dV6kWbHH61_j-IecS2KT4suhjFH8hHECE6tG"
+    }
 
 ### Update account
 
