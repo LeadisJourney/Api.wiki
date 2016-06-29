@@ -13,9 +13,9 @@ POST v0.1/api/userexperience
       "Type" : "Compilation"
     }
 
-Language can be C or C++
-Type can be Compilation or Execution
-RequestId is a string.
+Language can be C or C++   
+Type can be Compilation or Execution   
+RequestId is a string.   
 
 ##### Returned
 
