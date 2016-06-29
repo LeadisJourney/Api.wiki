@@ -7,9 +7,25 @@ POST v0.1/api/userexperience
 ##### Requested
 
     {
-      "Id" : "1456865464",
-      
-      "Code": "..."
+      "RequestId" : "1456865464",
+      "Language" : "C",
+      "Code": "...",
+      "Type" : "Compilation"
     }
 
+Language can be C or C++
+Type can be Compilation or Execution
+RequestId is a string.
+
 ##### Returned
+
+    {
+      "Status" : "OK",
+      "Errors" : "[...][...]",
+      "Warnings" : "[...][...]',
+      "Result" : "..."
+    }
+
+Errors and Warnings are Collections
+Status can be OK or KO
+Result is a string
