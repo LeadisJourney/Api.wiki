@@ -26,8 +26,6 @@ RequestId is a string.
       "Result" : "..."
     }
 
-Errors and Warnings are Collections
-
-Status can be OK or KO
-
+Errors and Warnings are Collections   
+Status can be OK or KO   
 Result is a string
