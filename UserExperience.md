@@ -22,7 +22,7 @@ RequestId is a string.
     {
       "Status" : "OK",
       "Errors" : "[...][...]",
-      "Warnings" : "[...][...]',
+      "Warnings" : "[...][...]",
       "Result" : "..."
     }
 
