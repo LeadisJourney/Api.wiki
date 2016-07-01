@@ -1,5 +1,8 @@
 # UserExperience - V0.1
 
+In order to request the API for this method, we need an auhtorization.
+This header is needed : Authorization       Bearer [Valid Token]    
+
 ### Send user's code
 
 POST v0.1/api/userexperience
