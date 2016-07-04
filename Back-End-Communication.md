@@ -17,7 +17,7 @@ POST v0.1/ce/status
     }
 
 Language can be "C" or "C++".   
-Type can be "Compilation" or "Execution".
+Type can be "Compilation" or "Execution".   
 Exercise is the name of the exercise.   
 
 ##### Returned
