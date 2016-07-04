@@ -13,7 +13,7 @@ POST v0.1/ce/status
       "Code": "int main() {...}",
       "Language": "C",
       "Type": "Compilation"
-      "Exercise" "laMeilleur"
+      "Exercise" "laMeilleure"
     }
 
 Language can be "C" or "C++".   
