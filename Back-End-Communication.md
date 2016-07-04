@@ -13,11 +13,12 @@ POST v0.1/ce/status
       "Code": "int main() {...}",
       "Language": "C",
       "Type": "Compilation"
-      "Exercise" "1"
+      "Exercise" "laMeilleur"
     }
 
 Language can be "C" or "C++".   
-Type can be "Compilation" or "Execution".   
+Type can be "Compilation" or "Execution".
+Exercise is the name of the exercise.   
 
 ##### Returned
 
