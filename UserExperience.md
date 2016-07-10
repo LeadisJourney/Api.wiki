@@ -13,12 +13,13 @@ POST v0.1/api/userexperience
       "RequestId" : "1456865464",
       "Language" : "C",
       "Code": "...",
-      "Type" : "Compilation"
+      "Type" : "Compilation",
+      "Exercise" : "ExerciseName"
     }
 
 Language can be C or C++   
 Type can be Compilation or Execution   
-RequestId is a string.   
+RequestId and Exercise are strings.   
 
 ##### Returned
 
