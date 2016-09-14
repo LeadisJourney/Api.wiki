@@ -34,3 +34,24 @@ GET v0.1/api/tutorials
 Type can be Text, Video or Image.    
 In the last cases, the content will be a link.    
 Each tutorial can have many sources.    
+
+### Get By Id
+
+GET v0.1/api/tutorials/"id"
+
+##### Requested
+
+    No body   
+
+##### Returned
+
+    {
+      "id": "1",
+      "title": "First tuto !",
+      "sources": [ 
+                  { 
+                     "type" : "Text",
+                     "content" : "Lorem Ipsum"
+                  }
+                  ]
+    }
