@@ -55,3 +55,27 @@ GET v0.1/api/tutorials/"id"
                   }
                   ]
     }
+
+### Create a tutorial
+
+POST v0.1/api/tutorials
+
+##### Requested
+
+    {
+      "title": "First tuto !",
+      "exerciceId" : "1",
+      "sources": [ 
+                  { 
+                     "type" : "Text",
+                     "content" : "Lorem Ipsum"
+                  }
+                  ]
+    }    
+    
+ExerciceId is the ID of the exercice in relation with this tutorial.   
+
+##### Returned
+   
+    200 OK
+    
