@@ -1,5 +1,7 @@
 # Exercice - V0.1   
    
+Each following action must be authorized by a token.
+
 ### Create an exercice
 
 POST v0.1/api/exercice
