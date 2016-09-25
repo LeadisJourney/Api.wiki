@@ -45,3 +45,21 @@ GET v0.1/api/exercice
         "sources": []
       }
     ]
+
+
+### Get By Id
+
+GET v0.1/api/exercice/"id"
+
+##### Requested
+
+    No body   
+
+##### Returned
+
+    {
+      "id": 1,
+      "title": "Je suis le premier exercice",
+      "position": 1,
+      "sources": []
+    }
