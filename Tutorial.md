@@ -2,7 +2,7 @@
 
 ### Get All Tutorials
 
-GET v0.1/api/tutorials
+GET v0.1/api/tutorial
 
 ##### Requested
 
@@ -37,7 +37,7 @@ Each tutorial can have many sources.
 
 ### Get By Id
 
-GET v0.1/api/tutorials/"id"
+GET v0.1/api/tutorial/"id"
 
 ##### Requested
 
@@ -58,7 +58,7 @@ GET v0.1/api/tutorials/"id"
 
 ### Create a tutorial
 
-POST v0.1/api/tutorials
+POST v0.1/api/tutorial
 
 ##### Requested
 
