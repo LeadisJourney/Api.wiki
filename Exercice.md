@@ -1,0 +1,24 @@
+# Exercice - V0.1   
+   
+### Create an exercice
+
+POST v0.1/api/exercice
+
+##### Requested
+
+    {
+	"title" : "Premier exercice",
+	"position" : "1",
+	"sources" :[
+      {
+        "type": "Text",
+        "content": "Je suis une source exercice TEST"
+      }
+    ]
+    }    
+If the position is " 1 ", it means that this is the first exercice the user will resolve.   
+
+##### Returned
+   
+    200 OK
+    
