@@ -1,5 +1,8 @@
 # Account - V0.1
 
+In order to request the API for these methods, we need an authorization. (exepting for Create and Login)        
+This header is needed : Authorization       Bearer [Valid Token]    
+
 ### Create account
 
 POST v0.1/api/account
