@@ -1,5 +1,7 @@
 # Tutorial - V0.1
 
+Each following action must be authorized by a token.
+
 ### Get All Tutorials
 
 GET v0.1/api/tutorial
