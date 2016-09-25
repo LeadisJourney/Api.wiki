@@ -1,6 +1,8 @@
 # Exercice - V0.1   
    
-Each following action must be authorized by a token.
+In order to request the API for these methods, we need an authorization.     
+This header is needed : Authorization       Bearer [Valid Token]    
+
 
 ### Create an exercice
 
