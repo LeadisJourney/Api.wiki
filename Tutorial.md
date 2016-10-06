@@ -82,3 +82,19 @@ ExerciceId is the ID of the exercice in relation with this tutorial.
    
     200 OK
     
+### Update a tutorial     
+
+PUT/v0.1/api/tutorial    
+
+#### Requested
+
+    {
+      "title" : "...",   
+      "position" : "1",   
+      "sources": [    
+                  {    
+                     "type" : "Text",   
+                     "content" : "Lorem Ipsum"   
+                  }       
+                  ]    
+    }     
