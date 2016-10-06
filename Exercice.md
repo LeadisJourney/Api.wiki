@@ -67,3 +67,20 @@ GET v0.1/api/exercice/"id"
       "position": 1,
       "sources": []
     }
+
+### Update an exercice     
+
+PUT/v0.1/api/exercice    
+
+#### Requested
+
+    {
+      "title" : "...",   
+      "position" : "1",   
+      "sources": [    
+                  {    
+                     "type" : "Text",   
+                     "content" : "Lorem Ipsum"   
+                  }       
+                  ]    
+    }     
