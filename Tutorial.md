@@ -90,7 +90,7 @@ PUT/v0.1/api/tutorial
 
     {
       "title" : "...",   
-      "position" : "1",   
+      "exerciceid" : "1",   
       "sources": [    
                   {    
                      "type" : "Text",   
