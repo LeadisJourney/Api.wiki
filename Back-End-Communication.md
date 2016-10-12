@@ -16,7 +16,7 @@ POST v0.1/ce/status
       "Exercise" "laMeilleure"
     }
 
-Language can be "C" or "C++".   
+Language can be "C" or "CPP".   
 Type can be "Compilation" or "Execution".   
 Exercise is the name of the exercise.   
 
