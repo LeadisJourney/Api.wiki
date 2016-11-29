@@ -84,7 +84,7 @@ ExerciceId is the ID of the exercice in relation with this tutorial.
     
 ### Update a tutorial     
 
-PUT/v0.1/api/tutorial    
+PUT/v0.1/api/tutorial/"id"    
 
 #### Requested
 
@@ -98,3 +98,19 @@ PUT/v0.1/api/tutorial
                   }       
                   ]    
     }     
+
+##### Returned
+   
+    200 OK
+
+### Delete a tutorial     
+
+DELETE/v0.1/api/tutorial/"id"    
+
+#### Requested
+
+     No body 
+
+##### Returned
+   
+    200 OK
