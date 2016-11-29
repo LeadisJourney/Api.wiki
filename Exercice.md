@@ -70,7 +70,7 @@ GET v0.1/api/exercice/"id"
 
 ### Update an exercice     
 
-PUT/v0.1/api/exercice    
+PUT/v0.1/api/exercice/"id"    
 
 #### Requested
 
@@ -84,3 +84,16 @@ PUT/v0.1/api/exercice
                   }       
                   ]    
     }     
+
+
+### Delete an exercice    
+
+DELETE/v0.1/api/exercice/"id"    
+
+#### Requested
+
+     No body 
+
+##### Returned
+   
+    200 OK
