@@ -27,6 +27,7 @@ Exercise is the name of the exercise.
       "Errors" : ["I'm an error", "Another one"],
       "Warnings" : ["I'm a warning", "Me Too"],
       "Result" : "..."
+      "Graphic" : "Information needed by the graphic side"
     }
 
 Errors and Warnings are collections, can be empty.
